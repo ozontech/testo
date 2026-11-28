@@ -25,7 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Fixed a bug when skipped tests in suite would trigger "no suite tests" warning.
+- Fixed a bug when skipped tests in a suite would trigger "no suite tests" warning.
 
 ## [1.5.0] - 2026-06-14
 
@@ -105,6 +105,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial stable version.
 
+[1.9.0]: https://github.com/ozontech/testo/compare/v1.8.0...v1.9.0
+[1.8.0]: https://github.com/ozontech/testo/compare/v1.7.0...v1.8.0
+[1.7.0]: https://github.com/ozontech/testo/compare/v1.6.0...v1.7.0
 [1.6.0]: https://github.com/ozontech/testo/compare/v1.5.1...v1.6.0
 [1.5.1]: https://github.com/ozontech/testo/compare/v1.5.0...v1.5.1
 [1.5.0]: https://github.com/ozontech/testo/compare/v1.4.0...v1.5.0
