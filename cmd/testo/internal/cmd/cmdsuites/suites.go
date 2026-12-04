@@ -17,7 +17,7 @@ func init() {
 	cli.Add(
 		"suites", func(f *flag.FlagSet, c *Cmd) {
 			// the default template is a valid constant
-			_ = c.Format.Set("{{ .Package }}/{{ .Suite }}")
+			_ = c.Format.Set("{{ .Package }}#{{ .Suite }}.{{ .Test }}")
 
 			f.StringVar(
 				&c.Load.Tags,

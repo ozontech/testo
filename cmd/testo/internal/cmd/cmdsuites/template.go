@@ -12,36 +12,36 @@ import (
 var currentFile string
 
 //types:start
-type Data struct {
+type Data struct { // defaults to Package#Suite.Test
 	Package Package // suite package
 	Suite   Suite   // current suite
 	Test    Test    // current test for this suite
 	Tests   []Test  // all tests
 }
 
-type Package struct {
+type Package struct { // defaults to Path.Name
 	Name string
 	Path string
 	Dir  string
 }
 
-type Suite struct {
+type Suite struct { // defaults to Name
 	Name string
 	Pos  Pos
 }
 
-type Test struct {
+type Test struct { // defaults to Name
 	Name         string
 	Pos          Pos
 	Parametrized bool
 	Parameters   []Parameter
 }
 
-type Parameter struct {
+type Parameter struct { // defaults to Name
 	Name string
 }
 
-type Pos struct {
+type Pos struct { // defaults to Path:Line:Column
 	Dir      string // file dir
 	Filename string // base file name
 	Path     string // absolute path
@@ -51,12 +51,16 @@ type Pos struct {
 
 //types:end
 
+func (d Data) String() string {
+	return fmt.Sprintf("%s#%s.%s", d.Package, d.Suite, d.Test)
+}
+
 func (p Parameter) String() string {
 	return p.Name
 }
 
 func (p Package) String() string {
-	return p.Name
+	return fmt.Sprintf("%s.%s", p.Path, p.Name)
 }
 
 func (s Suite) String() string {
